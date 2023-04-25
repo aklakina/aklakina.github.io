@@ -34,7 +34,7 @@ jobs:
         CI: true
     
     - name: push to github pages
-      run: git config --global user.email "levi@placa.me" && git config --global user.name "aklakina" && git init && git add . && git commit -m "build ${{github.run_number}}" && git remote add origin https://$token@github.com/aklakina/aklakina.github.io.git && git push -u origin master
+      run: git config --global user.email "levi@placa.me" && git config --global user.name "aklakina" && git init && git add . && git commit -m "build ${{github.run_number}}" && git remote add origin https://$token:@github.com/aklakina/aklakina.github.io.git && git push -u origin master
       working-directory: build
       env:
         token: ${{ secrets.GITHUB_TOKEN }}
