@@ -20,12 +20,11 @@ jobs:
     - uses: actions/checkout@v3
     
     - name: checkout github pages
-      uses: actions/checkout@v3
-      with:
-        token: ${{ secrets.GITHUB_TOKEN }}
-        ref: master
-        repository: aklakina/aklakina.github.io
-        path: build
+      run: git clone https://github.com/aklakina/aklakina.github.io.git build
+      
+    - name: clean cloned repo
+      run: rm -rf $(ls)
+      working-directory: build
     
     - name: Use Node.js 12.x
       uses: actions/setup-node@v1
@@ -42,7 +41,7 @@ jobs:
         CI: true
     
     - name: push to github pages
-      run: git add . && git commit -m "build ${{github.run_number}}" && git push -u origin master
+      run: git config --global user.email "levi@placa.me" && git config --global user.name "aklakina" && git add . && git commit -m "build ${{github.run_number}}" && git push -u origin master
       working-directory: build
       env:
         token: ${{ secrets.GITHUB_TOKEN }}
