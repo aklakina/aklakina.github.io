@@ -24,7 +24,7 @@ jobs:
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
         ref: master
-        repository: aklakina/aklakina.github.io
+        repository: aklakina/aklakina.github.io.git
         path: build
     
     - name: Use Node.js 12.x
