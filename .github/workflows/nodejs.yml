@@ -24,12 +24,15 @@ jobs:
       with:
         node-version: 12.x
     - run: npm install
-    - run: npm ci
+    - run: node git_data_fetcher.mjs
+      env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: aklakina
     - run: npm run build --if-present
     - run: npm test
       env:
         CI: true
     
     - name: push to github pages
-      run: git init && git add . && git commit -m "build ${{github.run_number}}" && git remote add origin https://github.com/aklakina/aklakina.github.io.git && git push -u origin master
+      run: git config --global user.email "levi@placa.me" && git config --global user.name "aklakina" && git init && git add . && git commit -m "build ${{github.run_number}}" && git remote add origin https://${{secrets.GITHUB_TOKEN}}@github.com/aklakina/aklakina.github.io.git && git push -u origin master
       working-directory: build
