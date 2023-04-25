@@ -18,10 +18,6 @@ jobs:
 
     steps:
     - uses: actions/checkout@v3
-      
-    - name: clean cloned repo
-      run: rm -rf $(ls)
-      working-directory: build
     
     - name: Use Node.js 12.x
       uses: actions/setup-node@v1
