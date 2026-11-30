@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Levente László Papp · DevOps & Infrastructure Engineer</title>
+  <meta name="description" content="DevOps engineer in Budapest. Terraform provider development, VMware automation, Azure DevOps platform engineering and open source contributions.">
+  <meta property="og:title" content="Levente László Papp · DevOps & Infrastructure Engineer">
+  <meta property="og:description" content="Terraform providers, VMware automation, Azure DevOps and open source.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aklakina.github.io/">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/54154570?v=4">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><span class="prompt">~/</span>aklakina</a>
+    <nav>
+      <a href="#focus">Focus</a>
+      <a href="#open-source">Open source</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/54154570?v=4" alt="Levente László Papp" width="132" height="132">
+      <div>
+        <p class="eyebrow">DevOps &amp; Infrastructure Engineer · Budapest</p>
+        <h1>Levente László Papp</h1>
+        <p class="lead">
+          I build the tooling that keeps infrastructure declarative: Terraform providers in Go,
+          VMware and Azure DevOps automation, and credential lifecycles nobody has to babysit.
+          Most of what I need upstream, I contribute upstream.
+        </p>
+        <div class="stats">
+          <div><strong>10</strong><span>merged upstream PRs</span></div>
+          <div><strong>8</strong><span>upstream projects</span></div>
+          <div><strong>3+</strong><span>years in DevOps</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#open-source">See contributions</a>
+          <a class="btn" href="https://github.com/aklakina" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/levente-papp-1b92ab145" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus areas -->
+    <section id="focus">
+      <h2>What I work on</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Terraform provider development</h3>
+          <p>New resources, data sources and state fixes in Go for the Azure DevOps, vSphere and Elastic Stack providers, with acceptance tests and docs.</p>
+          <ul class="tags"><li>Go</li><li>Terraform Plugin SDK</li><li>OpenTofu</li></ul>
+        </article>
+        <article class="card">
+          <h3>Azure DevOps platform engineering</h3>
+          <p>Managing a large Azure DevOps organisation as code: security namespaces and ACLs, service connections, secure files, area paths and pipelines.</p>
+          <ul class="tags"><li>Azure DevOps</li><li>REST APIs</li><li>Pipelines</li></ul>
+        </article>
+        <article class="card">
+          <h3>VMware virtualisation automation</h3>
+          <p>Provisioning and customising VMs end to end: Terraform for vSphere, govmomi, Ansible's VMware collection and Packer image builds.</p>
+          <ul class="tags"><li>vSphere</li><li>govmomi</li><li>Ansible</li><li>Packer</li></ul>
+        </article>
+        <article class="card">
+          <h3>Secrets &amp; credential lifecycle</h3>
+          <p>Zero-downtime rotation for the long-lived tokens and client secrets that workload identity federation can't reach, built in pure OpenTofu.</p>
+          <ul class="tags"><li>OpenTofu</li><li>GitOps</li><li>Security</li></ul>
+        </article>
+        <article class="card">
+          <h3>Data &amp; systems background</h3>
+          <p>Before DevOps: Big Data warehouse loading pipelines, legacy C/Pascal debugging, and plenty of C++ (Qt, concurrency, algorithms).</p>
+          <ul class="tags"><li>SQL Server</li><li>Cloudera</li><li>C/C++</li><li>Qt</li></ul>
+        </article>
+        <article class="card">
+          <h3>Everyday toolbox</h3>
+          <p>The things I reach for to glue it all together.</p>
+          <ul class="tags"><li>Python</li><li>PowerShell</li><li>Bash</li><li>Docker</li><li>Linux</li><li>Elastic</li><li>Git</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Open source -->
+    <section id="open-source">
+      <div class="section-head">
+        <h2>Open source contributions</h2>
+        <div class="filter" role="group" aria-label="Filter contributions">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="merged">Merged</button>
+          <button data-filter="open">In review</button>
+        </div>
+      </div>
+
+      <div class="upstream">
+        <div class="upstream-head">
+          <h3><a href="https://github.com/microsoft/terraform-provider-azuredevops" target="_blank" rel="noopener">microsoft/terraform-provider-azuredevops</a></h3>
+          <p>Brought low-level security management to the provider: discover security namespaces, generate their tokens and manage any permission bit, plus a generic service connection resource.</p>
+        </div>
+        <ul class="prs">
+          <li data-state="merged"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1473" target="_blank" rel="noopener">New resource <code>azuredevops_security_permissions</code> for low-level permission management</a><span class="meta">#1473 · Mar 2026</span></li>
+          <li data-state="merged"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1472" target="_blank" rel="noopener">New data source <code>azuredevops_security_namespace_token</code> for generating ACL tokens</a><span class="meta">#1472 · Jan 2026</span></li>
+          <li data-state="merged"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1471" target="_blank" rel="noopener">New data sources <code>azuredevops_security_namespaces</code> and <code>azuredevops_security_namespace</code></a><span class="meta">#1471 · Jan 2026</span></li>
+          <li data-state="merged"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1400" target="_blank" rel="noopener">New resource <code>azuredevops_serviceendpoint_generic_v2</code></a><span class="meta">#1400 · Nov 2025</span></li>
+          <li data-state="merged"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1543" target="_blank" rel="noopener">Service endpoint type data sources</a><span class="meta">#1543 · May 2026</span></li>
+          <li data-state="open"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1587" target="_blank" rel="noopener">New resource <code>azuredevops_area_tree</code> for managing area path hierarchies</a><span class="meta">#1587 · Jul 2026</span></li>
+          <li data-state="open"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1545" target="_blank" rel="noopener">Validate permission names in the security permissions resource</a><span class="meta">#1545 · Apr 2026</span></li>
+          <li data-state="open"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1544" target="_blank" rel="noopener">Fix <code>serviceendpoint_generic_v2</code> error handling and authentication updates</a><span class="meta">#1544 · Apr 2026</span></li>
+          <li data-state="open"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1542" target="_blank" rel="noopener">Project- and folder-level release management security namespaces</a><span class="meta">#1542 · Apr 2026</span></li>
+          <li data-state="open"><a href="https://github.com/microsoft/terraform-provider-azuredevops/pull/1380" target="_blank" rel="noopener">Secure file resource with pipeline authorization</a><span class="meta">#1380 · May 2025</span></li>
+        </ul>
+      </div>
+
+      <div class="upstream">
+        <div class="upstream-head">
+          <h3><a href="https://github.com/vmware/terraform-provider-vsphere" target="_blank" rel="noopener">vmware/terraform-provider-vsphere</a></h3>
+          <p>Fixed disk state drift and added control over where VM metadata lands on the datastore.</p>
+        </div>
+        <ul class="prs">
+          <li data-state="merged"><a href="https://github.com/vmware/terraform-provider-vsphere/pull/2730" target="_blank" rel="noopener">Add <code>datastore_path</code> for VM metadata sub-folder placement</a><span class="meta">#2730 · Jun 2026</span></li>
+          <li data-state="merged"><a href="https://github.com/vmware/terraform-provider-vsphere/pull/2476" target="_blank" rel="noopener">Read disk backing info correctly so it persists in state</a><span class="meta">#2476 · Aug 2025</span></li>
+        </ul>
+      </div>
+
+      <div class="upstream">
+        <div class="upstream-head">
+          <h3><a href="https://github.com/vmware/govmomi" target="_blank" rel="noopener">vmware/govmomi</a></h3>
+          <p>The Go library and <code>govc</code> CLI behind most vSphere tooling.</p>
+        </div>
+        <ul class="prs">
+          <li data-state="merged"><a href="https://github.com/vmware/govmomi/pull/4062" target="_blank" rel="noopener">Entity name derivation for <code>import.vmdk</code></a><span class="meta">#4062 · Aug 2026</span></li>
+        </ul>
+      </div>
+
+      <div class="upstream">
+        <div class="upstream-head">
+          <h3><a href="https://github.com/ansible-collections/vmware.vmware" target="_blank" rel="noopener">ansible-collections/vmware.vmware</a></h3>
+          <p>Windows guest customisation from Ansible.</p>
+        </div>
+        <ul class="prs">
+          <li data-state="merged"><a href="https://github.com/ansible-collections/vmware.vmware/pull/455" target="_blank" rel="noopener"><code>vm_apply_customization</code>: add <code>windows_sysprep_text</code> option</a><span class="meta">#455 · Nov 2026</span></li>
+        </ul>
+      </div>
+
+      <div class="upstream">
+        <div class="upstream-head">
+          <h3><a href="https://github.com/elastic/terraform-provider-elasticstack" target="_blank" rel="noopener">elastic/terraform-provider-elasticstack</a></h3>
+          <p>Least-privilege API key management.</p>
+        </div>
+        <ul class="prs">
+          <li data-state="open"><a href="https://github.com/elastic/terraform-provider-elasticstack/pull/4352" target="_blank" rel="noopener">Allow <code>manage_own_api_key</code> to delete <code>elasticstack_elasticsearch_security_api_key</code></a><span class="meta">#4352 · Jul 2026</span></li>
+        </ul>
+      </div>
+
+      <div class="upstream">
+        <div class="upstream-head">
+          <h3><a href="https://github.com/kroshu/chessmaster" target="_blank" rel="noopener">kroshu/chessmaster</a></h3>
+          <p>KUKA's open source robotics organisation.</p>
+        </div>
+        <ul class="prs">
+          <li data-state="merged"><a href="https://github.com/kroshu/chessmaster/pull/2" target="_blank" rel="noopener">Chess master feature</a><span class="meta">#2 · Jan 2026</span></li>
+        </ul>
+      </div>
+
+      <div class="upstream">
+        <div class="upstream-head">
+          <h3>Azure DevOps SDKs</h3>
+          <p>Referencing secure files by name instead of ID.</p>
+        </div>
+        <ul class="prs">
+          <li data-state="open"><a href="https://github.com/microsoft/azure-devops-node-api/pull/591" target="_blank" rel="noopener">microsoft/azure-devops-node-api: use the name instead of the ID as a secure file reference</a><span class="meta">#591 · Mar 2024</span></li>
+          <li data-state="open"><a href="https://github.com/microsoft/azure-pipelines-tasks-common-packages/pull/307" target="_blank" rel="noopener">microsoft/azure-pipelines-tasks-common-packages: <code>securefiles-common</code> uses the name by default</a><span class="meta">#307 · Mar 2024</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid cards">
+        <article class="card project featured">
+          <div class="project-top"><h3><a href="https://github.com/aklakina/gaean-key" target="_blank" rel="noopener">Gaean Key</a></h3><span class="lang hcl">HCL</span></div>
+          <p><strong>Rotate the credentials you can't federate.</strong> An OpenTofu project that mints, rotates and distributes long-lived API tokens, client secrets and access keys from YAML in Git. A two-phase scheme keeps the old and new credential valid together, so consumers switch over with zero downtime.</p>
+          <ul class="tags"><li>OpenTofu</li><li>GitOps</li><li>GitHub</li><li>GitLab</li><li>MIT</li></ul>
+        </article>
+        <article class="card project">
+          <div class="project-top"><h3><a href="https://github.com/aklakina/scheduling-hell" target="_blank" rel="noopener">Scheduling Hell</a></h3><span class="lang js">Apps Script</span></div>
+          <p>A Google Sheets based scheduler for a gaming group: a state machine in the sheet itself, Discord webhook notifications and reminders, automatic archiving and player combination analysis.</p>
+          <ul class="tags"><li>Google Apps Script</li><li>Discord</li></ul>
+        </article>
+        <article class="card project">
+          <div class="project-top"><h3><a href="https://github.com/aklakina/mineos_miner" target="_blank" rel="noopener">MineOS Miner</a></h3><span class="lang lua">Lua</span></div>
+          <p>An autonomous mining turtle for Minecraft computers: finite state machine core, persistence across restarts, lava refuelling, a HUD and telemetry, with a minified build and tests.</p>
+          <ul class="tags"><li>Lua</li><li>FSM</li><li>Automation</li></ul>
+        </article>
+        <article class="card project">
+          <div class="project-top"><h3><a href="https://github.com/ED-MMA" target="_blank" rel="noopener">ED-MMA (Elite Money)</a></h3><span class="lang java">Java · C++</span></div>
+          <p>A mission overview tool for Elite Dangerous massacre missions. Started in C++ with a Qt Design Studio UI, then rewritten in Java with a file-watcher based journal parser, Hibernate persistence and event handling.</p>
+          <ul class="tags"><li>Java</li><li>Hibernate</li><li>C++</li><li>Qt</li></ul>
+        </article>
+        <article class="card project">
+          <div class="project-top"><h3><a href="https://github.com/aklakina/OptimizedSearch" target="_blank" rel="noopener">OptimizedSearch</a></h3><span class="lang cpp">C++</span></div>
+          <p>A performance-focused C++ bot that plays match-3 games.</p>
+          <ul class="tags"><li>C++</li><li>Search algorithms</li></ul>
+        </article>
+        <article class="card project">
+          <div class="project-top"><h3><a href="https://github.com/aklakina/JunctionXBudapestKapocs" target="_blank" rel="noopener">Catchy</a></h3><span class="lang cpp">C++</span></div>
+          <p>Our team's project for the JunctionX Budapest hackathon.</p>
+          <ul class="tags"><li>Hackathon</li><li>C++</li></ul>
+        </article>
+      </div>
+      <p class="more"><a href="https://github.com/aklakina?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub →</a></p>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">Feb 2023 – present</div>
+          <div class="what">
+            <h3>DevOps Engineer · <a href="https://www.kuka.com/" target="_blank" rel="noopener">KUKA Hungary</a></h3>
+            <p>Platform and infrastructure automation in the DevOps Center of Excellence: Azure DevOps as code, VMware build infrastructure, Terraform modules and providers, observability with the Elastic stack, and the upstream fixes that work needs.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Nov 2022 – Feb 2023</div>
+          <div class="what">
+            <h3>C Developer · <a href="https://www.astron.hu/en/" target="_blank" rel="noopener">Astron Informatics</a></h3>
+            <p>Debugging and maintaining a legacy C and Pascal codebase.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Oct 2021 – Nov 2022</div>
+          <div class="what">
+            <h3>Data Warehouse Developer · <a href="https://www.starferry.hu/" target="_blank" rel="noopener">Star Ferry</a></h3>
+            <p>Built and maintained the loading processes of a Big Data warehouse on SQL Server and Cloudera, with Windows and Linux automation around them.</p>
+          </div>
+        </li>
+      </ol>
+
+      <h2 class="sub">Education</h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">2021 –</div>
+          <div class="what">
+            <h3>Computer Engineering (B.Sc.) · Budapest University of Technology and Economics</h3>
+            <p>Faculty of Electrical Engineering and Informatics (BME VIK).</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2019 – 2022</div>
+          <div class="what">
+            <h3>Molecular Bionics Engineering (B.Sc.) · Pázmány Péter Catholic University</h3>
+            <p>Faculty of Information Technology and Bionics: bioinformatics, C++ development, VHDL.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <h2>Get in touch</h2>
+      <p>Happy to talk about Terraform providers, Azure DevOps automation, VMware or anything in between.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:tret2100@gmail.com">tret2100@gmail.com</a>
+        <a class="btn" href="https://github.com/aklakina" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/levente-papp-1b92ab145" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Levente László Papp · Plain HTML and CSS, hosted on GitHub Pages.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
